@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSYPHERM Platform | From Perception to Action</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pipeline {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 5rem;
+            position: relative;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .pipeline-step {
+            flex: 1;
+            min-width: 150px;
+            background: var(--surface-color);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border-silver);
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            transition: var(--transition-smooth);
+        }
+        .pipeline-step:hover {
+            border-color: var(--accent-gold);
+            box-shadow: var(--gold-glow);
+        }
+        .pipeline-arrow {
+            color: var(--accent-gold);
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loader overlay -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">PSYPHERM</div>
+            <div class="loader-progress">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-content">
+            <a href="index.html" class="logo">PSYPHERM<span class="logo-dot"></span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="technology.html">Technology</a>
+                <a href="products.html">Products</a>
+                <a href="applications.html">Applications</a>
+                <a href="platform.html">Platform</a>
+                <a href="company.html">Company</a>
+                <div class="nav-search-bar">
+                    <span class="nav-search-icon">🔍</span>
+                    <input type="text" placeholder="Search systems...">
+                </div>
+                <a href="contact.html" class="btn-contact">Get in Touch</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Subpage Hero Header -->
+        <section class="subpage-hero">
+            <div class="container">
+                <div class="section-header" style="margin-bottom: 0;">
+                    <span style="color: var(--accent-gold); text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em; font-size: 0.8rem; display: block; margin-bottom: 0.5rem;">Pipeline Architecture</span>
+                    <h1>From Perception to Action</h1>
+                    <p>Our platforms are designed to process environmental sensory feeds into local deterministic motor control.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Platform Details Split -->
+        <section class="platform-details" style="background: var(--bg-color); padding-top: 2rem;">
+            <div class="container">
+                <div class="visual-split">
+                    <div class="text-content">
+                        <p class="reveal">Whether navigating industrial floors, monitoring local air parameters, or tracking arm movements, the PSYPHERM system runs entirely at the hardware edge.</p>
+                        <p class="reveal" style="margin-top: 1.5rem; color: var(--text-secondary);">By avoiding cloud dependencies, we eliminate connectivity failures, secure private industrial environments, and provide microsecond control responses.</p>
+                    </div>
+                    <div class="visual-box reveal">
+                        <img src="assets/control.png" alt="Decision Logic Pipeline">
+                        <div class="visual-overlay"></div>
+                    </div>
+                </div>
+
+                <!-- Pipeline Pipeline Graph -->
+                <div class="pipeline reveal">
+                    <div class="pipeline-step">
+                        <h3 style="color: var(--accent-gold); margin-bottom: 0.5rem; font-size: 1.2rem;">Sensors</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">Raw Input Feed</p>
+                    </div>
+                    <div class="pipeline-arrow">➔</div>
+                    <div class="pipeline-step">
+                        <h3 style="color: var(--accent-gold); margin-bottom: 0.5rem; font-size: 1.2rem;">Compute</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">Edge Processing</p>
+                    </div>
+                    <div class="pipeline-arrow">➔</div>
+                    <div class="pipeline-step">
+                        <h3 style="color: var(--accent-gold); margin-bottom: 0.5rem; font-size: 1.2rem;">Inference</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">On-board AI Logic</p>
+                    </div>
+                    <div class="pipeline-arrow">➔</div>
+                    <div class="pipeline-step">
+                        <h3 style="color: var(--accent-gold); margin-bottom: 0.5rem; font-size: 1.2rem;">Control</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">Deterministic Flow</p>
+                    </div>
+                    <div class="pipeline-arrow">➔</div>
+                    <div class="pipeline-step">
+                        <h3 style="color: var(--accent-gold); margin-bottom: 0.5rem; font-size: 1.2rem;">Response</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">Mechatronic Action</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">PSYPHERM<span class="logo-dot"></span></a>
+                    <p>Engineering autonomous machines, embedded perception, and cyber-minimalist industrial hardware.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="products.html">Shwasam Pro</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Technology</h4>
+                    <ul>
+                        <li><a href="technology.html">Perception</a></li>
+                        <li><a href="technology.html">Embedded compute</a></li>
+                        <li><a href="applications.html">Control Systems</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="company.html">Careers</a></li>
+                        <li><a href="contact.html">Contact Engineering</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PSYPHERM Systems. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
+

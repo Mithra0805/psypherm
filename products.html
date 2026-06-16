@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHWASAM | Intelligent Air Purification For Every Breath</title>
+    <meta name="description" content="Designed to continuously sense, analyze, and purify indoor air using embedded intelligence and adaptive control.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader overlay -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">PSYPHERM</div>
+            <div class="loader-progress">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-content">
+            <a href="index.html" class="logo">PSYPHERM<span class="logo-dot"></span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="technology.html">Technology</a>
+                <a href="products.html" class="active">Products</a>
+                <a href="applications.html">Applications</a>
+                <a href="platform.html">Platform</a>
+                <a href="company.html">Company</a>
+                <div class="nav-search-bar">
+                    <span class="nav-search-icon">🔍</span>
+                    <input type="text" placeholder="Search systems...">
+                </div>
+                <a href="contact.html" class="btn-contact">Get in Touch</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="shwasam-hero-container">
+            <canvas id="hero-particles-canvas"></canvas>
+            <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 2; width: 100%;">
+                
+                <!-- Left: Product copy -->
+                <div class="hero-text-overlay" style="text-align: left; margin: 0; padding: 0;">
+                    <h1 class="silver-text gold-text" data-text="SHWASAM" style="font-size: 5rem; margin-bottom: 1rem; display: block;">SHWASAM</h1>
+                    <span class="slide-badge" style="animation: neonPulse 4s infinite; margin-bottom: 1.5rem;">Sense. Purify. Breathe.</span>
+                    <h3 style="font-size: 1.8rem; color: var(--accent-gold); margin-bottom: 1.5rem;">Intelligent Air Purification For Every Breath</h3>
+                    <p style="margin-left: 0; text-align: left;">Designed to continuously sense, analyze, and purify indoor air using embedded intelligence and adaptive control.</p>
+                    <div class="cta-group">
+                        <a href="#cta-final" class="btn-primary">Buy Now</a>
+                        <a href="#airflow-section" class="btn-secondary">Watch Demo</a>
+                        <a href="#specifications" class="btn-secondary">View Specifications</a>
+                    </div>
+                </div>
+
+                <!-- Right: High-end floating 3D render with glowing indicator -->
+                <div class="hero-visual-center">
+                    <div class="stadium-glow-indicator"></div>
+                    <img src="assets/shwasam-main.png" alt="SHWASAM Purifier Main Render" class="hero-main-render">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Product Showcase Section -->
+        <section id="showcase-section" style="background: var(--surface-color); padding: 8rem 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span style="color: var(--accent-gold);">Craftsmanship</span>
+                    <h2>Beautifully Engineered</h2>
+                    <p>Minimal form. Maximum performance. Designed to seamlessly blend into high-end smart homes.</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 5rem; align-items: center;">
+                    <!-- Left: Interactive 3D Card with Glare & Hover tilt -->
+                    <div class="showcase-3d-container">
+                        <div class="showcase-3d-card">
+                            <div class="card-glare"></div>
+                            <div class="showcase-device-wrapper">
+                                <div class="device-hue-overlay" id="device-hue-overlay"></div>
+                                <img src="assets/shwasam-main.png" alt="SHWASAM Purifier 3D Card Model" id="showcase-device-image">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Specs details & interactive color swatch selection -->
+                    <div class="text-content">
+                        <h3 style="font-size: 2.2rem; color: var(--text-primary);">Stealth Aesthetics</h3>
+                        <p>SHWASAM combines advanced multi-stage filtration, environmental sensing, and local edge computing in a compact, triangular geometric design built to maximize structural stability and airflow intake.</p>
+                        
+                        <div style="border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 2rem; margin-top: 1rem;">
+                            <h4 style="color: var(--accent-gold); margin-bottom: 1rem; font-size: 0.95rem;">Dimensions</h4>
+                            <ul style="list-style: none; display: grid; gap: 0.6rem; color: var(--text-secondary); font-size: 0.95rem;">
+                                <li>📏 <strong>Height:</strong> 58 cm</li>
+                                <li>📐 <strong>Width:</strong> 28 cm</li>
+                                <li>⚖️ <strong>Weight:</strong> 5.2 kg</li>
+                            </ul>
+                        </div>
+
+                        <!-- Available Colors -->
+                        <div class="color-selector-wrapper" style="border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 2rem; margin-top: 1rem;">
+                            <h4 style="color: var(--text-primary); font-size: 0.95rem;">Available Colors</h4>
+                            <div class="color-swatches-grid">
+                                <div class="swatch white" data-color="white" title="White"></div>
+                                <div class="swatch black active" data-color="black" title="Black"></div>
+                                <div class="swatch silver" data-color="silver" title="Silver"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Airflow Animation Section -->
+        <section id="airflow-section" style="background: var(--bg-color); padding: 8rem 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 5rem; align-items: center;">
+                    <!-- Left: Copy -->
+                    <div class="text-content">
+                        <span style="color: var(--accent-gold); text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em; font-size: 0.8rem; display: block; margin-bottom: 0.5rem;">Pure Circulation</span>
+                        <h2 style="font-size: 3rem; background: var(--silver-glamour); -webkit-background-clip: text; background-clip: text; color: transparent;">Clean Air, Engineered Intelligently</h2>
+                        <p>Multi-stage filtration captures dust, allergens, smoke, odors, and harmful microparticles. Air is drawn from the 360-degree base vents, processed locally at the edge, and circulated back into the environment through a whisper-quiet top radial fan.</p>
+                        
+                        <div style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem;">
+                            <div style="display: flex; gap: 1rem; align-items: center;">
+                                <div style="width: 12px; height: 12px; background: #a1a1a6; border-radius: 50%;"></div>
+                                <span style="font-size: 0.85rem; color: var(--text-secondary);">Polluted Air Input (Vents)</span>
+                            </div>
+                            <div style="display: flex; gap: 1rem; align-items: center;">
+                                <div style="width: 12px; height: 12px; background: #00D1FF; border-radius: 50%; box-shadow: 0 0 8px #00D1FF;"></div>
+                                <span style="font-size: 0.85rem; color: var(--text-secondary);">Filter Extraction & Sensor Validation</span>
+                            </div>
+                            <div style="display: flex; gap: 1rem; align-items: center;">
+                                <div style="width: 12px; height: 12px; background: #00ffc4; border-radius: 50%; box-shadow: 0 0 8px #00ffc4;"></div>
+                                <span style="font-size: 0.85rem; color: var(--text-secondary);">Clean Air Output (Radial Top)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Live Canvas Simulation -->
+                    <div class="airflow-visualizer-container">
+                        <canvas id="airflow-canvas"></canvas>
+                        <div class="airflow-overlay-card">
+                            <h4 style="color: var(--accent-gold); font-size: 0.85rem; margin-bottom: 0.5rem; text-transform: uppercase;">Filtration Sequence</h4>
+                            <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.5; margin: 0;">Interactive simulation of particles traversing the custom pre-filter, HEPA H13 mesh, and activated carbon layers under real-time telemetry supervision.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Smart Features Cards Section -->
+        <section id="features-section" style="background: var(--surface-color); padding: 8rem 0;">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-left: auto; margin-right: auto;">
+                    <span style="color: var(--accent-gold);">Intelligence</span>
+                    <h2>Adaptive Smart Features</h2>
+                    <p>SHWASAM is engineered with a powerful compute core running local perception loops to sense and adjust to threats instantly.</p>
+                </div>
+
+                <div class="features-glass-grid">
+                    <!-- Real-Time Monitoring -->
+                    <div class="feature-glass-card reveal">
+                        <div class="feature-glass-card-icon">📊</div>
+                        <h3>Real-Time Air Monitoring</h3>
+                        <p>Continuous measurement of PM2.5, volatile compounds (VOCs), ambient temperature, and humidity levels. Visual indicators stream real-time AQI reports directly to the hardware console.</p>
+                    </div>
+
+                    <!-- Adaptive Intelligence -->
+                    <div class="feature-glass-card reveal">
+                        <div class="feature-glass-card-icon">🧠</div>
+                        <h3>Adaptive Intelligence</h3>
+                        <p>SHWASAM continuously learns from local telemetry patterns, automatically dialing fan speeds up during spikes or locking energy-saving modes when room occupancy is low.</p>
+                    </div>
+
+                    <!-- Quiet Operation -->
+                    <div class="feature-glass-card reveal">
+                        <div class="feature-glass-card-icon">🔇</div>
+                        <h3>Quiet Operation</h3>
+                        <p>Runs as low as 20 dB. The custom metallic-finish fan grille is geometrically optimized to suppress turbulence, making it perfect for bedrooms, offices, libraries, and hospitals.</p>
+                    </div>
+
+                    <!-- Energy Efficient -->
+                    <div class="feature-glass-card reveal">
+                        <div class="feature-glass-card-icon">🔋</div>
+                        <h3>Energy Efficient</h3>
+                        <p>Consuming just 35 W at full load. Engineered with dynamic sleep throttling to maximize purification output while retaining a minimal carbon footprint.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exploded Filter Stack (Exploded Cutaway) -->
+        <section class="exploded-view-section">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-left: auto; margin-right: auto; margin-bottom: 2rem;">
+                    <span style="color: var(--accent-gold);">Internal Cutaway</span>
+                    <h2>Exploded Component View</h2>
+                    <p>Scroll down to separate the core engineering layers of the SHWASAM hardware stack.</p>
+                </div>
+
+                <div class="exploded-stack-outer">
+                    <div class="exploded-container">
+                        <!-- Top Outlet Cap -->
+                        <div class="exploded-layer exploded-cap">
+                            <div class="exploded-layer-title">
+                                <span>🌪️</span>
+                                <h4>Air Outlet & Radial Fan Grille</h4>
+                            </div>
+                            <div class="exploded-layer-tech">Top Fan Cap</div>
+                        </div>
+
+                        <!-- Carbon Layer -->
+                        <div class="exploded-layer exploded-carbon">
+                            <div class="exploded-layer-title">
+                                <span>🟤</span>
+                                <h4>Activated Carbon Layer</h4>
+                            </div>
+                            <div class="exploded-layer-tech">Odor Capture</div>
+                        </div>
+
+                        <!-- HEPA Filter -->
+                        <div class="exploded-layer exploded-hepa">
+                            <div class="exploded-layer-title">
+                                <span>⚪</span>
+                                <h4>HEPA H13 Filter Mesh</h4>
+                            </div>
+                            <div class="exploded-layer-tech">99.97% Particles</div>
+                        </div>
+
+                        <!-- Pre-filter -->
+                        <div class="exploded-layer exploded-pre">
+                            <div class="exploded-layer-title">
+                                <span>🕸️</span>
+                                <h4>Coarse Mesh Pre-Filter</h4>
+                            </div>
+                            <div class="exploded-layer-tech">Dust & Hair</div>
+                        </div>
+
+                        <!-- Engine Core -->
+                        <div class="exploded-layer exploded-core">
+                            <div class="exploded-layer-title">
+                                <span>⚙️</span>
+                                <h4>Laser Sensor Core & Base Housing</h4>
+                            </div>
+                            <div class="exploded-layer-tech">Edge Compute</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery-section" style="background: var(--bg-color); padding: 8rem 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span style="color: var(--accent-gold);">Visual Showcase</span>
+                    <h2>Industrial Gallery</h2>
+                    <p>An aesthetic breakdown of the SHWASAM casing and environment integration.</p>
+                </div>
+
+                <!-- Sliced Composite Gallery Grid -->
+                <div class="gallery-grid-collage">
+                    
+                    <div class="gallery-slice-item slice-front reveal">
+                        <div class="gallery-slice-image"></div>
+                        <div class="gallery-slice-caption">
+                            <h4>Front View</h4>
+                            <p>Obsidian Housing casing design</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slice-item slice-top reveal">
+                        <div class="gallery-slice-image"></div>
+                        <div class="gallery-slice-caption">
+                            <h4>Radial Grill</h4>
+                            <p>Optimal top-down air exhaust</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slice-item slice-lifestyle reveal">
+                        <div class="gallery-slice-image"></div>
+                        <div class="gallery-slice-caption">
+                            <h4>Living Room Placement</h4>
+                            <p>Cyber-Minimalist living integration</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slice-item slice-close reveal">
+                        <div class="gallery-slice-image"></div>
+                        <div class="gallery-slice-caption">
+                            <h4>Stadium RGB LED</h4>
+                            <p>Recessed active telemetry strip</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Specifications Section -->
+        <section id="specifications" style="background: var(--surface-color); padding: 8rem 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span style="color: var(--accent-gold);">Hardware Specifications</span>
+                    <h2>System Data Sheet</h2>
+                    <p>Raw specifications and engineering parameters for the flagship SHWASAM platform.</p>
+                </div>
+
+                <table class="specs-panel-table reveal">
+                    <tr>
+                        <td class="spec-name">Filtration Standard</td>
+                        <td class="spec-value">HEPA H13 + Radial Activated Carbon Grid (99.97% microscopic capture)</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-name">Integrated Sensors</td>
+                        <td class="spec-value">Laser PM2.5 particles sensor, High-accuracy Ambient Temperature & Humidity sensor</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-name">Operation Modes</td>
+                        <td class="spec-value">Smart Auto mode, Custom Manual mode override, Ultra-quiet Sleep mode</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-name">Noise Output</td>
+                        <td class="spec-value">20 dB (Sleep Mode) – 45 dB (Turbo Purge Mode)</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-name">Coverage Capability</td>
+                        <td class="spec-value">Up to 500 sq. ft. (46 m²) with full air exchange twice per hour</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-name">Connectivity & Control</td>
+                        <td class="spec-value">WiFi 2.4GHz + Local API integration & PSYPHERM smartphone app</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-name">Energy Consumption</td>
+                        <td class="spec-value">35 W maximum draw (Smart sleep mode drops power usage below 4W)</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-name">Telemetry Panel</td>
+                        <td class="spec-value">Vertical stadium OLED touch controller and RGB indicator strip</td>
+                    </tr>
+                    <tr>
+                        <td class="spec-name">Air Quality feedback</td>
+                        <td class="spec-value">Real-time local computing of AQI levels based on PM2.5 count</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- Interactive removes Section -->
+        <section id="removal-section" style="background: var(--bg-color); padding: 8rem 0;">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-left: auto; margin-right: auto;">
+                    <span style="color: var(--accent-gold);">Interactive Elimination</span>
+                    <h2>See What SHWASAM Removes</h2>
+                    <p>SHWASAM is built to strip the atmosphere of organic and chemical contaminants instantly. Hover over elements to learn details.</p>
+                </div>
+
+                <div class="removal-grid">
+                    <div class="removal-card reveal">
+                        <span class="removal-icon">🦠</span>
+                        <h4>Bacteria</h4>
+                    </div>
+                    <div class="removal-card reveal">
+                        <span class="removal-icon">🌫️</span>
+                        <h4>Smoke</h4>
+                    </div>
+                    <div class="removal-card reveal">
+                        <span class="removal-icon">🌼</span>
+                        <h4>Pollen</h4>
+                    </div>
+                    <div class="removal-card reveal">
+                        <span class="removal-icon">🐕</span>
+                        <h4>Pet Hair</h4>
+                    </div>
+                    <div class="removal-card reveal">
+                        <span class="removal-icon">💨</span>
+                        <h4>Dust</h4>
+                    </div>
+                    <div class="removal-card reveal">
+                        <span class="removal-icon">🧪</span>
+                        <h4>VOCs</h4>
+                    </div>
+                    <div class="removal-card reveal">
+                        <span class="removal-icon">😷</span>
+                        <h4>Allergens</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mobile App Section with Phone Mockup -->
+        <section id="mobile-app-section" style="background: var(--surface-color); padding: 8rem 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 5rem; align-items: center;">
+                    
+                    <!-- Left: Interactive Smartphone dashboard mockup -->
+                    <div class="phone-mockup-wrapper">
+                        <div class="phone-body">
+                            <div class="phone-speaker-camera"></div>
+                            <div class="phone-screen" id="phone-screen-interface">
+                                <div class="phone-app-header">
+                                    <span class="phone-app-title">AEROOS v1.0</span>
+                                    <span class="phone-signal-icons">⚡ LTE 📶 🔋 98%</span>
+                                </div>
+
+                                <!-- AQI Dial -->
+                                <div class="phone-aqi-dial">
+                                    <span class="phone-aqi-value" id="telemetry-aqi-value">12</span>
+                                    <span class="phone-aqi-label">Current AQI</span>
+                                    <span class="phone-status-badge" id="telemetry-aqi-text">PRISTINE</span>
+                                </div>
+
+                                <!-- Telemetry parameters -->
+                                <div class="phone-telemetry-grid">
+                                    <div class="phone-telemetry-card">
+                                        <span class="phone-telemetry-icon">🍃</span>
+                                        <div class="phone-telemetry-data">
+                                            <h5>PM2.5</h5>
+                                            <p><span id="telemetry-pm25">4.8</span> µg/m³</p>
+                                        </div>
+                                    </div>
+                                    <div class="phone-telemetry-card">
+                                        <span class="phone-telemetry-icon">🌡️</span>
+                                        <div class="phone-telemetry-data">
+                                            <h5>Temperature</h5>
+                                            <p><span id="telemetry-temp">22.4</span>°C</p>
+                                        </div>
+                                    </div>
+                                    <div class="phone-telemetry-card">
+                                        <span class="phone-telemetry-icon">💧</span>
+                                        <div class="phone-telemetry-data">
+                                            <h5>Humidity</h5>
+                                            <p><span id="telemetry-hum">45</span>%</p>
+                                        </div>
+                                    </div>
+                                    <div class="phone-telemetry-card">
+                                        <span class="phone-telemetry-icon">🛡️</span>
+                                        <div class="phone-telemetry-data">
+                                            <h5>Filter Health</h5>
+                                            <p id="telemetry-filter">98.40%</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Phone app controls -->
+                                <div class="phone-controls-row">
+                                    <button class="phone-btn active" id="phone-fan-auto">Auto</button>
+                                    <button class="phone-btn" id="phone-fan-speed">Manual</button>
+                                    <button class="phone-btn" id="phone-fan-sleep">Sleep</button>
+                                    <div id="phone-power-btn">⚡</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Text parameters -->
+                    <div class="text-content">
+                        <span style="color: var(--accent-gold); text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em; font-size: 0.8rem; display: block;">Control Anywhere</span>
+                        <h2 style="font-size: 3rem; background: var(--silver-glamour); -webkit-background-clip: text; background-clip: text; color: transparent;">Control Air Quality Anywhere</h2>
+                        <p>The PSYPHERM mobile dashboard gives you full remote telemetry. Interact with the live phone simulator to test control speed states and monitor system outputs in real-time.</p>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1.5rem;">
+                            <div>
+                                <h4 style="color: var(--accent-gold); font-size: 0.95rem; margin-bottom: 0.5rem;">📊 Air Quality Dashboard</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">View historical PM2.5, VOC levels, and humidity charts in high resolution.</p>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--accent-gold); font-size: 0.95rem; margin-bottom: 0.5rem;">⚡ Purifier Speed Control</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">Toggle between smart auto adjust loops or manual fan overrides.</p>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--accent-gold); font-size: 0.95rem; margin-bottom: 0.5rem;">🛡️ Filter Monitoring</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">Get precise, computed lifecycle reports of carbon and HEPA health grids.</p>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--accent-gold); font-size: 0.95rem; margin-bottom: 0.5rem;">📅 Smart Scheduling</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">Automate silent sleep parameters matching your personal daily agenda.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Applications Grid Section -->
+        <section id="applications-section" style="background: var(--bg-color); padding: 8rem 0;">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-left: auto; margin-right: auto;">
+                    <span style="color: var(--accent-gold);">Versatility</span>
+                    <h2>Intelligent Placement</h2>
+                    <p>Modular airflow control enables optimal performance across diverse environments.</p>
+                </div>
+
+                <div class="apps-grid">
+                    <!-- Home -->
+                    <div class="app-card reveal">
+                        <div class="app-card-img" style="background-image: url('assets/shwasam-collage.jpg'); background-position: 50% 100%;">
+                            <div class="app-card-overlay"></div>
+                        </div>
+                        <h4>🏠 Home</h4>
+                    </div>
+
+                    <!-- Office -->
+                    <div class="app-card reveal">
+                        <div class="app-card-img" style="background-image: url('assets/hero.png');">
+                            <div class="app-card-overlay"></div>
+                        </div>
+                        <h4>🏢 Office</h4>
+                    </div>
+
+                    <!-- Hospital -->
+                    <div class="app-card reveal">
+                        <div class="app-card-img" style="background-image: url('assets/perception.png');">
+                            <div class="app-card-overlay"></div>
+                        </div>
+                        <h4>🏥 Hospital</h4>
+                    </div>
+
+                    <!-- Schools -->
+                    <div class="app-card reveal">
+                        <div class="app-card-img" style="background-image: url('assets/robotics.png');">
+                            <div class="app-card-overlay"></div>
+                        </div>
+                        <h4>🏫 Schools</h4>
+                    </div>
+
+                    <!-- Hotels -->
+                    <div class="app-card reveal">
+                        <div class="app-card-img" style="background-image: url('assets/embedded.png');">
+                            <div class="app-card-overlay"></div>
+                        </div>
+                        <h4>🏨 Hotels</h4>
+                    </div>
+
+                    <!-- Workspaces -->
+                    <div class="app-card reveal">
+                        <div class="app-card-img" style="background-image: url('assets/control.png');">
+                            <div class="app-card-overlay"></div>
+                        </div>
+                        <h4>💻 Workspaces</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table Section -->
+        <section id="comparison-section" style="background: var(--surface-color); padding: 8rem 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span style="color: var(--accent-gold);">Competitive Advantage</span>
+                    <h2>Why SHWASAM</h2>
+                    <p>A structural, sensory, and computational comparison against standard purification methods.</p>
+                </div>
+
+                <div class="comparison-matrix-wrapper reveal">
+                    <table class="comparison-matrix">
+                        <thead>
+                            <tr>
+                                <th>Feature Matrix</th>
+                                <th>SHWASAM</th>
+                                <th>Traditional Purifiers</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="matrix-feature">Real-Time Sensor Streams</td>
+                                <td class="matrix-shwasam"><span class="matrix-check">✓</span> Live stream (PM2.5, VOCs, Temp, Hum)</td>
+                                <td class="matrix-other"><span class="matrix-cross">✗</span> None or coarse status LED</td>
+                            </tr>
+                            <tr>
+                                <td class="matrix-feature">Automatic Speed Regulation</td>
+                                <td class="matrix-shwasam"><span class="matrix-check">✓</span> Micro-controlled local feedback loops</td>
+                                <td class="matrix-other"><span class="matrix-other">Limited</span> Basic speed step timer</td>
+                            </tr>
+                            <tr>
+                                <td class="matrix-feature">Mobile Application Telemetry</td>
+                                <td class="matrix-shwasam"><span class="matrix-check">✓</span> Full local API & graph streams</td>
+                                <td class="matrix-other"><span class="matrix-other">Optional</span> Expensive premium addons</td>
+                            </tr>
+                            <tr>
+                                <td class="matrix-feature">Embedded Edge Intelligence</td>
+                                <td class="matrix-shwasam"><span class="matrix-check">✓</span> Local NPU processor (zero cloud risk)</td>
+                                <td class="matrix-other"><span class="matrix-cross">✗</span> Dumb circuit relay switch</td>
+                            </tr>
+                            <tr>
+                                <td class="matrix-feature">Acoustic Suppression</td>
+                                <td class="matrix-shwasam"><span class="matrix-check">✓</span> Suppressed down to 20 dB</td>
+                                <td class="matrix-other"><span class="matrix-other">Average</span> Loud motor buzz (35+ dB)</td>
+                            </tr>
+                            <tr>
+                                <td class="matrix-feature">Continuous Energy Draw</td>
+                                <td class="matrix-shwasam"><span class="matrix-check">✓</span> Highly optimized (35 W max)</td>
+                                <td class="matrix-other"><span class="matrix-other">Moderate</span> Average static draw (60+ W)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Call to Action Section -->
+        <section id="cta-final" style="background: radial-gradient(circle at center, #18181c 0%, #070708 100%); padding: 10rem 0; text-align: center; overflow: hidden; position: relative;">
+            <!-- Floating air background particles -->
+            <div style="position: absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:1;">
+                <div style="position:absolute; width:10px; height:10px; background:rgba(0, 209, 255, 0.15); border-radius:50%; top:20%; left:15%; animation: particleFloat 8s infinite;"></div>
+                <div style="position:absolute; width:14px; height:14px; background:rgba(212, 141, 59, 0.1); border-radius:50%; top:60%; left:80%; animation: particleFloat 10s infinite; animation-delay: 2s;"></div>
+                <div style="position:absolute; width:8px; height:8px; background:rgba(0, 209, 255, 0.2); border-radius:50%; top:80%; left:40%; animation: particleFloat 6s infinite; animation-delay: 4s;"></div>
+            </div>
+            
+            <div class="container" style="position: relative; z-index: 2;">
+                <span class="slide-badge">Breathe Better.</span>
+                <h2 style="font-size: 4.5rem; margin-bottom: 1rem; color: var(--text-primary); letter-spacing: 0.1em; background: var(--silver-glamour); -webkit-background-clip: text; background-clip: text; color: transparent;">Every Moment. Every Room.</h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto 3rem auto; font-size: 1.25rem;">SHWASAM combines sensory perception, edge compute efficiency, and premium filtration engineering into one seamless, atmospheric product.</p>
+                <div class="cta-group" style="justify-content: center;">
+                    <a href="contact.html" class="btn-primary">Buy Now</a>
+                    <a href="contact.html" class="btn-secondary">Contact Sales</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">PSYPHERM<span class="logo-dot"></span></a>
+                    <p>Engineering autonomous machines, embedded perception, and cyber-minimalist industrial hardware.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="products.html">Shwasam Pro</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Technology</h4>
+                    <ul>
+                        <li><a href="technology.html">Perception</a></li>
+                        <li><a href="technology.html">Embedded compute</a></li>
+                        <li><a href="applications.html">Control Systems</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="company.html">Careers</a></li>
+                        <li><a href="contact.html">Contact Engineering</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PSYPHERM Systems. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts CDN linkages -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="main.js?v=3"></script>
+    <script src="assets/shwasam.js?v=3"></script>
+</body>
+</html>

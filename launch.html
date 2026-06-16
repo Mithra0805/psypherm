@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSYPHERM | Initializing Cinematic Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.28/build/spline-viewer.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600;700&display=swap');
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #050100;
+            font-family: 'Rajdhani', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #launch-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* The 3D Robot Viewer - High Visibility Gold */
+        .viewer-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            filter: brightness(3) contrast(1.1) saturate(1.5) sepia(0.2) hue-rotate(-5deg) drop-shadow(0 0 40px rgba(255, 215, 0, 0.3));
+        }
+
+        spline-viewer {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        /* Branding Overlay - Positioned to align between robot's hands */
+        .logo-box {
+            position: absolute;
+            top: 45%; /* Adjusted for humanoid robot hand alignment */
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.6);
+            z-index: 3;
+            opacity: 0;
+            transition: all 4s cubic-bezier(0.16, 1, 0.3, 1);
+            text-align: center;
+            pointer-events: none;
+            filter: blur(20px);
+        }
+
+        .revealing .logo-box {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+            filter: blur(0);
+        }
+
+        .logo-text {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 10rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            background: linear-gradient(
+                to bottom,
+                #4d3300 0%,
+                #b38b00 22%,
+                #fff3cc 45%,
+                #b38b00 50%,
+                #4d3300 100%
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 40px rgba(255, 243, 204, 0.4);
+            line-height: 0.8;
+        }
+
+        /* Cinematic Effects - Vibrant Gold Pulse */
+        .energy-core {
+            position: absolute;
+            top: 45%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(40px);
+            opacity: 0;
+            z-index: 2;
+            transition: opacity 3s ease;
+            pointer-events: none;
+        }
+
+        .revealing .energy-core {
+            opacity: 1;
+            animation: pulse 4s infinite ease-in-out;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.3; }
+            50% { transform: translate(-50%, -50%) scale(1.3); opacity: 0.6; }
+        }
+
+        .btn-enter {
+            margin-top: 5rem;
+            padding: 1.2rem 4rem;
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            cursor: pointer;
+            transition: all 0.5s ease;
+            opacity: 0;
+            pointer-events: none;
+            backdrop-filter: blur(10px);
+            border-radius: 4px;
+        }
+
+        .revealing.complete .btn-enter {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .btn-enter:hover {
+            background: #D4AF37;
+            color: #000;
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.5);
+            transform: translateY(-5px);
+        }
+
+        .vignette {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, transparent 0%, #050100 95%);
+            z-index: 2;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="launch-container">
+        <div class="vignette"></div>
+        <div class="viewer-container">
+            <spline-viewer url="https://prod.spline.design/6M8KSi77w76cfWC6/scene.splinecode" events-target="global" background="transparent"></spline-viewer>
+        </div>
+        <div class="energy-core"></div>
+        
+        <div class="logo-box">
+            <h1 class="logo-text gold-text" data-text="PSYPHERM" style="font-size: 8rem; letter-spacing: 0.15em;">PSYPHERM</h1>
+            <button class="btn-enter" onclick="window.location.href='index.html'">Establish Neural Link</button>
+        </div>
+    </div>
+
+    <script>
+        // Use standard window load event for better reliability on local files
+        window.addEventListener('load', () => {
+            const container = document.getElementById('launch-container');
+            
+            // Allow time for the 3D assets to buffer
+            setTimeout(() => {
+                container.classList.add('revealing');
+                
+                setTimeout(() => {
+                    container.classList.add('complete');
+                }, 3500);
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
+

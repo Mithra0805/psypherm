@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company | PSYPHERM Systems</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader overlay -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">PSYPHERM</div>
+            <div class="loader-progress">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-content">
+            <a href="index.html" class="logo">PSYPHERM<span class="logo-dot"></span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="technology.html">Technology</a>
+                <a href="products.html">Products</a>
+                <a href="applications.html">Applications</a>
+                <a href="platform.html">Platform</a>
+                <a href="company.html">Company</a>
+                <div class="nav-search-bar">
+                    <span class="nav-search-icon">🔍</span>
+                    <input type="text" placeholder="Search systems...">
+                </div>
+                <a href="contact.html" class="btn-contact">Get in Touch</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Subpage Hero Header -->
+        <section class="subpage-hero">
+            <div class="container">
+                <div class="section-header" style="margin-bottom: 0;">
+                    <span style="color: var(--accent-gold); text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em; font-size: 0.8rem; display: block; margin-bottom: 0.5rem;">Corporate Profile</span>
+                    <h1>Engineering the Next Gen</h1>
+                    <p>PSYPHERM is focused on creating advanced robotic and embedded technologies for the next wave of industrial automation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company split Section -->
+        <section class="company-details" style="background: var(--bg-color); padding-top: 2rem;">
+            <div class="container">
+                <div class="visual-split" style="grid-template-columns: 1.2fr 11fr; gap: 4rem;">
+                    <!-- Wait, in style.css we have visual-split as 1fr 1fr, which is better and handles itself responsive, let's keep it standard -->
+                </div>
+                <!-- Standard split layout -->
+                <div class="visual-split">
+                    <div class="text-content">
+                        <p class="reveal">We are building autonomous platforms that merge perception, local processing, and mechanical execution into compact, efficient, and scalable devices.</p>
+                        <div class="split-tech-features" style="margin-top: 2.5rem;">
+                            <div class="split-tech-card reveal">
+                                <h4>Advanced Research</h4>
+                                <p>Pushing boundaries in low-latency sensor fusion and local Edge neural network models.</p>
+                            </div>
+                            <div class="split-tech-card reveal">
+                                <h4>Co-Design</h4>
+                                <p>Coordinated hardware, firmware, and mechanical design to guarantee deterministic mechatronic behavior.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="visual-box reveal">
+                        <img src="assets/robotics.png" alt="Engineering Excellence">
+                        <div class="visual-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">PSYPHERM<span class="logo-dot"></span></a>
+                    <p>Engineering autonomous machines, embedded perception, and cyber-minimalist industrial hardware.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="products.html">Shwasam Pro</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Technology</h4>
+                    <ul>
+                        <li><a href="technology.html">Perception</a></li>
+                        <li><a href="technology.html">Embedded compute</a></li>
+                        <li><a href="applications.html">Control Systems</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="company.html">Careers</a></li>
+                        <li><a href="contact.html">Contact Engineering</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PSYPHERM Systems. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
+
